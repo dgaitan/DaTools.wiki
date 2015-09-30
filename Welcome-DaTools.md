@@ -1,4 +1,4 @@
-##Welcome to the DaTools wiki!
+##Welcome to the wiki DaTools!
 
 This is a little guide for the use and develop of datools. You can find the documentation from datools in [http:datools.davidgaitan.com](http:datools.davidgaitan.com) , but with the new change that appear in the **new version**, the documentation need a little change.
 
