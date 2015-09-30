@@ -1,2 +1,2 @@
 **DaTools**
-_a small boockstore css_
+_a small bookstore css_
