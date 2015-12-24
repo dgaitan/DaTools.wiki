@@ -204,3 +204,29 @@ Si queremos dividir la pantalla en tres, podemos hacer lo siguiente
 </div>
 ```
 
+## Alineando cajas
+
+Si queremos centrar una caja o alinearla hacia un lado, todo esto lo podemos ejecutar declarando valores como:
+
+```html
+<div class="contianer">
+  <div class="little-center-50">
+     ...
+  </div>
+</div>
+```
+
+Lo que hará esta clase es que va a centrar el div con un ancho de 50%, dejando los margenes automáticos. Ahora bien, si queremos mover solo esa caja a la izquierda los podemos hacer así:
+
+```html
+<div class="contianer grid-12">
+  <div class="little-right-50">
+     ...
+  </div>
+  <div class="little-left-50">
+    ...
+  </div>
+</div>
+```
+
+Todos estos valores son válidos para todas las medidas y para los dos sistemas de grids
