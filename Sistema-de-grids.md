@@ -2,7 +2,7 @@ El sistema de grids que contiene datools está basado en dos tipos, uno es en va
 
 Con respecto a los contenedor, tenemos varios tipos de contenedor, tenemos el contenedor que centra y alinea todos los elementos con un max-width donde dicha clase es `.container`, y también tenemos un contenedor que no tiene un max-width, de forma que ocupa todo el ancho de la pantalla pero manteniendo un padding-right y padding-left. Para llamar a este contenedor tenemos que usar el prefijo `.container-all`, pero si queremos utilizar toda la pantalla y sin paddings basta utilizar el prefijo `.container-full`.
 
-```
+```html
 <!-- contenedor con max-width -->
 <div class="container">
  ...
@@ -36,7 +36,7 @@ Todas las medidas de grid que vengan con el nombre little quiere decir que es un
 
 Un ejemplo de esto es el siguiente:
 
-```
+```html
 <!-- div que mide 50% de la pantalla en todo tamaño de pantalla -->
 <div class="container">
   <div class="little-50">
@@ -49,7 +49,7 @@ Un ejemplo de esto es el siguiente:
 
 Todas las medidas de grid que vengan con el nombre small quiere decir que es un valor válido para pantallas mayor o igual a 768px (por lo general son medidas para tablets), pero si usted deja solo el valor small como uno prefijo en el div, el valor va a hacer válido para todas los tamaños de pantallas.
  
-```
+```html
 <!-- div que mide 50% de la pantalla en todo tamaño de pantalla -->
 <div class="container">
   <div class="small-50">
@@ -60,7 +60,7 @@ Todas las medidas de grid que vengan con el nombre small quiere decir que es un 
 
 Ahora un ejemplo de como funcionaria un cambio de tamaño de pantalla haciendo que un div mida el 100% de la pantalla en un smartphone y el 50% de la pantalla en una tablet.
 
-```
+```html
 <!-- cambios de tamaños de divs en diferentes tamaños de pantallas -->
 <div class="container">
   <div class="little-100 small-50">
@@ -73,7 +73,7 @@ Ahora un ejemplo de como funcionaria un cambio de tamaño de pantalla haciendo q
 
 Todas las medidas de grid que vengan con el nombre medium quiere decir que es un valor válido para pantallas mayor o igual 998px (por lo general son medidas para laptos), pero si usted deja solo el valor medium como uno prefijo en el div, el valor va a hacer válido para todas los tamaños de pantallas.
 
-```
+```html
 <!-- cambios de tamaños de divs en diferentes tamaños de pantallas -->
 <div class="container">
   <div class="little-100 small-50 medium-40">
